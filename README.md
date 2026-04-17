@@ -111,6 +111,4 @@ Bu proje yalnızca **eğitim ve kişisel kullanım** amaçlıdır. Veriler [isya
 
 ---
 
-## 📄 Lisans
 
-Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
